@@ -28,20 +28,24 @@ It uses **Natural Language Processing (NLP)** with NLTK and a **Neural Network m
 ## ⚙️ Installation & Setup
 
 1. **Clone the repository**
-   ```bash
-   git clone https://github.com/your-username/College-Enquiry-Chatbot.git
-   cd College-Enquiry-Chatbot
+   - git clone https://github.com/your-username/College-Enquiry-Chatbot.git
+   - cd College-Enquiry-Chatbot
 2. **Create a virtual environment (recommended)**
-    python -m venv venv
-    source venv/bin/activate   # On Mac/Linux
-    venv\Scripts\activate      # On Windows
+    -python -m venv venv
+    -source venv/bin/activate   # On Mac/Linux
+    -venv\Scripts\activate      # On Windows
    
 3. **Install dependencies**
-   pip install -r requirements.txt
-4. **Train the model**
-   python trainingData.py
-5. **Run the chatbot**
-   python main.py
+
+   -pip install -r requirements.txt
+
+5. **Train the model**
+
+   -python trainingData.py
+
+6. **Run the chatbot**
+
+   -python main.py
 
 
 
